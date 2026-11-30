@@ -129,3 +129,7 @@ examples/온라인 학습 전략 과제/      실습용 가상 과제와 읽기�
 예제 읽기자료는 각 원저작물의 라이선스를 따릅니다(예제 폴더 README 참고).
 
 © 2026 HONGS LAB (홍순성)
+
+---
+
+**다른 스킬 보기**: 홍작가가 배포한 스킬 전체 목록은 [github.com/methylo](https://github.com/methylo)에 있습니다.
