@@ -1,0 +1,13 @@
+interface:
+  display_name: 직접 읽고 쓰는 레포트
+  short_description: 읽기자료 원문에서 근거를 뽑아 주장·구성·초안·점검·Word 제출까지 5단계 레포트 작성
+  default_prompt: $report-evidence 스킬로 첨부한 과제 안내와 읽기자료를 읽고 1단계 자료·근거 정리부터 진행해줘.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

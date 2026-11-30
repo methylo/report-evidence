@@ -1,0 +1,41 @@
+근거 메모 — 읽기자료 A·B에서 뽑은 근거 5개 (실습 예비 파일)
+※ report-evidence 스킬 실습용 가상 자료. 1단계 근거 정리를 건너뛸 때 첨부한다. 내 해석 칸은 직접 채운다.
+
+[A1]
+자료에서 확인한 내용: 원격 고등교육에서 자기조절학습의 여러 영역과 단계를 함께 지원하는 중재를 결합하면 도움이 된 것으로 정리된다.
+원문 인용: "As complex and multi-component as the process of SRL is, the combination of various interventions, and specific features, for more comprehensive support has also been found beneficial."
+출처 위치: Edisherashvili 외(2022), Abstract
+적용 범위: 연구 검토 논문. 개별 연구의 효과 크기나 수치를 끌어오지 않는다.
+내 해석: [내 해석: 비움]
+
+[A2]
+자료에서 확인한 내용: 노트 필기 도구에 점검(monitoring) 프롬프트를 더하면, 필기한 내용을 더 깊이 처리하고 분석하게 된다.
+원문 인용: "Also, a note-taking tool highly benefits from add-on monitoring prompts, and the combination results in more intensive processing and analysis of the notes taken."
+출처 위치: Edisherashvili 외(2022), Discussion, p. 16
+적용 범위: 연구 검토 논문의 논의 부분. 효과를 수치로 일반화하지 않는다.
+내 해석: [내 해석: 비움]
+
+[A3]
+자료에서 확인한 내용: 온라인 환경에서 공부를 잘 해내는 능력은 대학생이 원래 갖춘 것이 아니라 학습 과정에서 길러야 하며, 초기에 명시적인 지원과 훈련이 필요하다.
+원문 인용: "Operating efficiently in online learning environments is not an inherent competence that higher education students possess." / "Rather, it is a skill that needs to be developed in the process of learning and requires explicit support and training at an initial stage."
+출처 위치: Edisherashvili 외(2022), Discussion, p. 14
+적용 범위: 연구 검토 논문의 논의 부분. 지원이 필요하다는 방향 근거이며 특정 방법의 효과를 보장하지 않는다.
+내 해석: [내 해석: 비움]
+
+[B1]
+자료에서 확인한 내용: 핵심 사실·개념을 기억하도록, 핵심 개념을 몇 주에서 몇 달 간격을 둔 최소 두 번의 기회에 다시 접하게 하라고 권고한다.
+원문 인용: "To help students remember key facts, concepts, and knowledge, we recommend that teachers arrange for students to be exposed to key course concepts on at least two occasions—separated by a period of several weeks to several months."
+출처 위치: Pashler 외(2007), 권고 1, p. 5 (PDF 16쪽)
+적용 범위: 실천 안내서. 며칠 간격인지 같은 고정 일수는 원문에 없다.
+내 해석: [내 해석: 비움]
+
+[B2]
+자료에서 확인한 내용: 객관식보다 빈칸 채우기·단답형처럼 직접 떠올리게 하는 퀴즈가 학습을 돕고 기억을 오래 유지하게 한다.
+원문 인용: "In addition, quizzes or tests that require students to actively recall specific information (e.g., questions that use fill-in-the-blank or short-answer formats, as opposed to multiple-choice items) directly promote learning and help students remember information longer."
+출처 위치: Pashler 외(2007), 권고 5b, p. 21 (PDF 32쪽)
+적용 범위: 실천 안내서. 점수용 시험이 아니라 회상 연습이며 정답 피드백과 함께 쓴다.
+내 해석: [내 해석: 비움]
+
+서지 정보
+- Edisherashvili, N., Saks, K., Pedaste, M., & Leijen, Ä. (2022). Supporting self-regulated learning in distance learning contexts at higher education level: Systematic literature review. Frontiers in Psychology, 12, 792422. https://doi.org/10.3389/fpsyg.2021.792422
+- Pashler, H., Bain, P., Bottge, B., Graesser, A., Koedinger, K., McDaniel, M., & Metcalfe, J. (2007). Organizing instruction and study to improve student learning (NCER 2007-2004). National Center for Education Research, Institute of Education Sciences, U.S. Department of Education.
